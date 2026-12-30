@@ -1,0 +1,8 @@
+# IANA time zone and local reset time shared by all players.
+zone: UTC
+reset-time: '00:00'
+# Number of missed calendar days allowed between claims.
+grace-days: 1
+join-reminder: true
+# Required before the first claim. Minecraft playtime is measured in ticks.
+minimum-playtime-minutes: 0

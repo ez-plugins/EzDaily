@@ -1,0 +1,27 @@
+remote_theme: just-the-docs/just-the-docs
+title: EzDaily
+description: Daily rewards and login streaks for Paper and Folia
+url: https://ez-plugins.github.io
+baseurl: /EzDaily
+color_scheme: ezrtp
+heading_anchors: true
+search_enabled: true
+back_to_top: true
+aux_links:
+  GitHub:
+    - https://github.com/ez-plugins/EzDaily
+  Changelog:
+    - https://github.com/ez-plugins/EzDaily/blob/main/CHANGELOG.md
+aux_links_new_tab: true
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-relative-links
+footer_content: 'EzDaily is distributed under the MIT License.'
+exclude:
+  - Gemfile
+  - Gemfile.lock
+
+relative_links:
+  enabled: true
+  collections: false

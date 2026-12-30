@@ -1,0 +1,19 @@
+name: EzDaily
+version: '${project.version}'
+main: com.skyblockexp.ezdaily.EzDailyPlugin
+api-version: '1.21'
+folia-supported: true
+softdepend: [Vault, EzEconomy, PlaceholderAPI]
+commands:
+  daily:
+    description: Open the daily reward calendar
+    permission: ezdaily.use
+  ezdaily:
+    description: Manage EzDaily
+    permission: ezdaily.admin
+    usage: /ezdaily <reload|reset|rewards|resolve>
+permissions:
+  ezdaily.use:
+    default: true
+  ezdaily.admin:
+    default: op

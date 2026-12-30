@@ -1,0 +1,9 @@
+# Changes require a server restart.
+type: sqlite
+mysql:
+  host: localhost
+  port: 3306
+  database: ezdaily
+  username: ezdaily
+  password: ''
+  ssl: true

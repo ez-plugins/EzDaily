@@ -1,0 +1,24 @@
+# The seven days repeat as the streak advances.
+# ITEM uses a Bukkit material, COMMAND runs as console, MONEY uses EzEconomy's Vault currency.
+days:
+  1:
+    - {type: ITEM, value: BREAD, amount: 8}
+  2:
+    - {type: ITEM, value: IRON_INGOT, amount: 5}
+  3:
+    - {type: ITEM, value: COOKED_BEEF, amount: 12}
+  4:
+    - {type: ITEM, value: GOLD_INGOT, amount: 4}
+  5:
+    - {type: ITEM, value: EXPERIENCE_BOTTLE, amount: 8}
+  6:
+    - {type: ITEM, value: DIAMOND, amount: 2}
+  7:
+    - {type: ITEM, value: EMERALD, amount: 3}
+# Milestones are awarded once per continuous streak.
+milestones:
+  7:
+    - {type: ITEM, value: DIAMOND, amount: 3}
+# Example optional rewards
+# - {type: MONEY, value: vault, amount: 100}
+# - {type: COMMAND, value: 'give {player} apple 1', amount: 1}
